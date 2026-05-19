@@ -1,0 +1,34 @@
+   97  echo "Usuario=$(whoami)" >> datos_usuario.txt
+   98  git add datos_usuario.txt
+   99  git commit -m "ADD: agregado 1er ejercicio sobre datos_usuarios.txt"
+  100  echo "model name : Intel(R) Core(TM) i5 Processor" > info_pc.txt
+  101  git add info_pc.txt
+  102  git commit -m "feat: Añadiendo información de CPU"
+  103  echo -e "root:x:0:0:root:/root:/bin/bash\ndaemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin\nbin:x:2:2:bin:/bin:/usr/sbin/nologin" > lista_ordenada
+  104  git add lista_ordenada
+  105  git commit -m "ADD: Listado de usuarios ordenada"
+  106  cat << 'EOF' >> README.md
+
+## Datos del Alumno
+Alumno: Tobias Nicolini
+División: Tu División
+Turno: Tu Turno
+EOF
+
+  107  git add README.md
+  108  git commit -m "docs: actualizar README con datos del alumno"
+  109  echo 'mkdir -p $HOME/TP1/{arquitectura/Clase{1,2,3,4,5},so/Clase{1,2,3,4,5,6}}' > script_dir.sh
+  110  chmod +x script_dir.sh
+  111  git add script_dir.sh
+  112  git commit -m "ADD: Añadiendo script"
+  113  cat << 'EOF' >> README.md
+
+## Datos del Alumno
+Alumno: Tobias Nicolini
+División: 115
+Turno: Mañana
+EOF
+
+  114  git add README.md
+  115  git commit -m "docs: corregir datos de division y turno del alumno"
+  116  history 20 > Historial_comandos_NicoliniTobias.txt
