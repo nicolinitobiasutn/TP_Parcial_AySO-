@@ -9,12 +9,6 @@
   105  git commit -m "ADD: Listado de usuarios ordenada"
   106  cat << 'EOF' >> README.md
 
-## Datos del Alumno
-Alumno: Tobias Nicolini
-División: Tu División
-Turno: Tu Turno
-EOF
-
   107  git add README.md
   108  git commit -m "docs: actualizar README con datos del alumno"
   109  echo 'mkdir -p $HOME/TP1/{arquitectura/Clase{1,2,3,4,5},so/Clase{1,2,3,4,5,6}}' > script_dir.sh
@@ -29,6 +23,4 @@ División: 115
 Turno: Mañana
 EOF
 
-  114  git add README.md
-  115  git commit -m "docs: corregir datos de division y turno del alumno"
-  116  history 20 > Historial_comandos_NicoliniTobias.txt
+
